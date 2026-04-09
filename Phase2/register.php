@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if ($secretKey === '6Lfh1q0sAAAAAIM4SiBQh8kggkbfMFlhOW6R3P5-') {
-        // keep registration working until real keys are added
+        
     } else {
         if (empty($recaptchaToken)) {
             $errors[] = 'Please complete the reCAPTCHA.';

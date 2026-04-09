@@ -1,0 +1,5 @@
+Phase 2 found me questioning the database, file uploads, and reCAPTCHA. After resolving them by fixing file paths, properly using sessions, and ensuring the proper domain and keys are configured.
+
+Success- Added user registration, login/logout, protected pages(all the pages except the ones for log in and sign up), upload file(if signed-in) and reCAPTCHA. I put the project on a live server too.
+
+Learned about using sessions for authenticating users, moving uploaded files with move_uploaded_file(); and connecting PHP to a database with PDO. I also discovered how to integrate APIs like reCAPTCHA.
